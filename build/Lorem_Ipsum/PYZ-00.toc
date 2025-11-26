@@ -1,4 +1,4 @@
-('C:\\Users\\lucas\\development\\projects\\Lorum_Ipsum\\build\\myapp\\PYZ-00.pyz',
+('C:\\Users\\lucas\\development\\running\\Lorum_Ipsum\\build\\Lorem_Ipsum\\PYZ-00.pyz',
  [('PySide6',
    'C:\\Users\\lucas\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PySide6\\__init__.py',
    'PYMODULE'),

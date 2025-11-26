@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='myapp',
+    name='Lorem_Ipsum',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
